@@ -56,10 +56,27 @@ El proyecto utiliza tags para clasificar las pruebas (ej: `@smoke`, `@e2e`, `@ne
 
 Para ejecutar solo un grupo específico (Nota: esto depende de cómo se pasen los argumentos al runner, por defecto `mvn test` ejecuta todo lo definido en `TestParallel.java`).
 
-Si deseas ejecutar un feature específico desde la línea de comandos (ignorando el runner paralelo por un momento):
-```bash
-mvn test -Dkarate.options="--tags @smoke"
-```
+Ejemplos de ejecución filtrando por tags:
+
+- Solo escenarios de “smoke”:
+  ```bash
+  mvn test -Dkarate.options="--tags @smoke"
+  ```
+
+- Solo escenarios que muestran el clima consultado en los logs:
+  ```bash
+  mvn test -Dkarate.options="--tags @show_weather"
+  ```
+
+- Solo escenarios de calidad de datos de clima (rangos razonables de temperatura y viento):
+  ```bash
+  mvn test -Dkarate.options="--tags @data_quality"
+  ```
+
+- Solo escenarios de casos borde (inputs extremos, límites de coordenadas, formatos raros de texto):
+  ```bash
+  mvn test -Dkarate.options="--tags @edge_case"
+  ```
 
 ## 📊 Reportes de Pruebas
 
