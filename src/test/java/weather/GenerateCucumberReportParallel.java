@@ -17,7 +17,7 @@ import java.util.stream.Stream;
  * Clase que genera el reporte cucumber con todos los features ejecutados en el runner
  */
 public class GenerateCucumberReportParallel {
-
+    
     /**
      * Método que genera el reporte cucumber con los datos de los features ejecutados
      *
@@ -39,7 +39,7 @@ public class GenerateCucumberReportParallel {
         ReportBuilder reportBuilder = new ReportBuilder(jsonPaths, config);
         reportBuilder.generateReports();
     }
-
+    
     /**
      * Método que obtiene los path absolutos encontrados del archivo, si el archivo se encuentra duplicado devuelve la
      * cantidad encontrada

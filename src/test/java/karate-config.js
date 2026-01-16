@@ -10,5 +10,10 @@ function fn() {
     forecastBaseUrl: 'https://api.open-meteo.com/v1/forecast',
     defaultCity: 'Bogota'
   }
+  
+  // Configuración para reportes detallados
+  karate.configure('logPrettyRequest', true);
+  karate.configure('logPrettyResponse', true);
+  
   return config;
 }
